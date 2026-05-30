@@ -1,9 +1,11 @@
+<!-- RIGHT-ALIGNED FLOATING VISITORS COUNTER -->
 <p align="right">
   <a href="https://komarev.com/ghpvc/?username=DasDastinPRO">
     <img src="https://komarev.com/ghpvc/?username=DasDastinPRO&label=MATRIX+ACCESSES&color=00D2FF&style=flat-square" alt="Profile Views" />
   </a>
 </p>
 
+<!-- CENTER HEADER SETUP -->
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=26&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=600&height=50&lines=DasDastinPRO" alt="Name" />
 </p>
@@ -18,18 +20,17 @@
   <code>Breaking things to see how they work. 🇩🇪</code>
 </p>
 
+<!-- CORE TARGET LINKS -->
 <p align="center">
-  <a href="https://aetherware.cc/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-aetherware.cc-00D2FF?style=for-the-badge&logo=google-chrome&logoColor=black&labelColor=1a1b26" alt="Website" />
+  <a href="https://github.com/DasDastinPROs/LibHijacktor" target="_blank">
+    <img src="https://img.shields.io/badge/Repository-LibHijacktor-00D2FF?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26" alt="LibHijacktor Repo" />
   </a>
-  <a href="https://discord.gg/BTfAuSTf4q" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-Server-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1b26" alt="Discord" />
-  </a>
-  <a href="https://www.tiktok.com/@aetherware7" target="_blank">
-    <img src="https://img.shields.io/badge/TikTok-@aetherware7-EE1D52?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=1a1b26" alt="TikTok" />
+  <a href="https://enclave-3w44.onrender.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Platform-Enclave-00D2FF?style=for-the-badge&logo=render&logoColor=white&labelColor=1a1b26" alt="Enclave Platform" />
   </a>
 </p>
 
+<!-- LIVE DISCORD PRESENCE WIDGET -->
 <p align="center">
   <a href="https://discord.com/users/1271157313490784310">
     <img src="https://lanyard-profile-readme.vercel.app/api/1271157313490784310?idle=faa61a&dnd=ed4245&online=3ba55c&offline=747f8d&bg=1a1b26" alt="Discord Presence" width="400px"/>
@@ -56,6 +57,7 @@
 
 <table width="100%" border="0" cellpadding="5" cellspacing="0">
   <tr>
+    <!-- COLUMN 1: GAME EXPLOITS -->
     <td width="33%" valign="top">
       <h4 align="center">🎯 Game Exploits</h4>
       <p align="center">
@@ -69,6 +71,7 @@
         <img src="https://img.shields.io/badge/Colorbot-1a1b26?style=flat-square&logo=color&logoColor=white&labelColor=00D2FF" />
       </p>
     </td>
+    <!-- COLUMN 2: SYSTEM & SECURITY -->
     <td width="33%" valign="top">
       <h4 align="center">⚙️ System & Security</h4>
       <p align="center">
@@ -78,6 +81,7 @@
         <img src="https://img.shields.io/badge/LibHijacktor-DLL_Hooking-1a1b26?style=flat-square&logo=bookstack&logoColor=white&labelColor=00D2FF" />
       </p>
     </td>
+    <!-- COLUMN 3: WEB & SOFTWARE -->
     <td width="34%" valign="top">
       <h4 align="center">🌐 Web & Software</h4>
       <p align="center">
